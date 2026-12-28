@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "divedesk"
+version = "0.3.0"
+description = "Computer-use agent for old 4GB laptops: brain in cloud, hands local"
+requires-python = ">=3.10"
+dependencies = ["Pillow"]
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+hands = ["pyautogui"]
+voice = ["sounddevice", "numpy", "pyttsx3"]
+
+[project.scripts]
+divedesk = "divedesk.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["divedesk*"]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" fill="#0a0e0a"/>
+<circle cx="1050" cy="60" r="180" fill="#a3e635" opacity="0.14"/>
+<text x="70" y="150" font-family="Arial Black,Arial" font-size="96" fill="#f4f7f0">Dive<tspan fill="#a3e635">Desk</tspan></text>
+<text x="74" y="215" font-family="Arial" font-size="34" fill="#c9d4c0">Computer use for a 4GB laptop. Brain in the cloud, hands at home.</text>
+<text x="74" y="285" font-family="Consolas,monospace" font-size="26" fill="#a3e635">"YouTube-e lofi music search koro" → watch it click.</text>
+</svg>
